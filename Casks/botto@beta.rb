@@ -1,10 +1,10 @@
 cask "botto@beta" do
-  version "0.2.0-beta.1"
-  sha256 "33281cd5d4a11605b302b058465ef709a601c8db4c161b466941b616d76fb2bf"
+  version "0.2.0-beta.2"
+  sha256 "c171c8dfe05cc0f1a5f7c96aa2505f2d0f3ab0298cc89834ef5c5072d8ef4fe6"
 
-  url "https://github.com/sreejithraman/Botto/releases/download/v0.2.0-beta.1/Botto-0.2.0-beta.1.zip"
+  url "https://github.com/sreejithraman/Botto/releases/download/v0.2.0-beta.2/Botto-0.2.0-beta.2.zip"
   name "Botto Beta"
-  desc "Native Mac companion and local T3 engine host for Botto (beta channel)"
+  desc "Mac companion and local T3 engine host for Botto (beta channel)"
   homepage "https://github.com/sreejithraman/Botto"
 
   auto_updates true
