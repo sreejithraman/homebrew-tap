@@ -1,8 +1,8 @@
 cask "snip-snap@beta" do
-  version "0.6.1-beta.373"
-  sha256 "cac9519afcf36d48d6715282fc223bb24e94940b59eebffb709d0aac3e35c385"
+  version "0.6.1-beta.374"
+  sha256 "065bd4874d5e144dacd1760af54e4de2497a2d049d6e762e6f7e93ec96760e64"
 
-  url "https://github.com/sreejithraman/snip-snap/releases/download/v0.6.1-beta.373/Snip-Snap-0.6.1.zip"
+  url "https://github.com/sreejithraman/snip-snap/releases/download/v0.6.1-beta.374/Snip-Snap-0.6.1.zip"
   name "Snip Snap Beta"
   desc "Keep saved snips ready to use later"
   homepage "https://sree.world/snip-snap"
