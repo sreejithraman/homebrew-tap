@@ -21,10 +21,11 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
       - name: Update the pinned DMG
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          curl --fail --silent --show-error --retry 2 --max-time 30 \
-            https://api.github.com/repos/minor-inventions/morse-releases/releases/latest \
-            | ruby scripts/update-morse-cask.rb
+          gh api repos/minor-inventions/morse-releases/releases/latest > "$RUNNER_TEMP/morse-release.json"
+          ruby scripts/update-morse-cask.rb < "$RUNNER_TEMP/morse-release.json"
       - name: Publish the updated cask
         shell: bash
         run: |
