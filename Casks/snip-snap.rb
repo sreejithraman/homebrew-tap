@@ -1,6 +1,6 @@
 cask "snip-snap" do
-  version "0.6.0"
-  sha256 "b9d9c03529ca8eba3098ee5045d264597bd00db178c3e26905bcc9610e84fdc5"
+  version "0.6.1"
+  sha256 "93658236b177a7d7f2ad48abe798114bfde99a520618f768a7b36aff7dcd0d7a"
 
   url "https://github.com/sreejithraman/snip-snap/releases/download/v#{version}/Snip-Snap-#{version}.zip"
   name "Snip Snap"
