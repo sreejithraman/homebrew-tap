@@ -9,7 +9,7 @@ abort "Expected a stable Morse release" unless tag.match?(/\Av\d+\.\d+\.\d+\z/) 
                                               release["draft"] == false && release["prerelease"] == false
 
 version = tag.delete_prefix("v")
-url = "https://github.com/saviii/morse-releases/releases/download/#{tag}/Morse.dmg"
+url = "https://github.com/minor-inventions/morse-releases/releases/download/#{tag}/Morse.dmg"
 assets = release.fetch("assets").select { |asset| asset["name"] == "Morse.dmg" }
 abort "Expected one published Morse.dmg at #{url}" unless assets.length == 1 &&
                                                           assets.first["browser_download_url"] == url

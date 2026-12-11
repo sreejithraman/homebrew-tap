@@ -23,7 +23,7 @@ jobs:
         shell: bash
         run: |
           curl --fail --silent --show-error --retry 2 --max-time 30 \
-            https://api.github.com/repos/saviii/morse-releases/releases/latest \
+            https://api.github.com/repos/minor-inventions/morse-releases/releases/latest \
             | ruby scripts/update-morse-cask.rb
       - name: Publish the updated cask
         shell: bash

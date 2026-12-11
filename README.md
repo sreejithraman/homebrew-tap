@@ -42,7 +42,7 @@ Local dictation for Apple Silicon Macs running macOS 15 or later.
 brew install --cask sreejithraman/tap/morse
 ```
 
-The cask installs the DMG from [Morse's GitHub releases](https://github.com/saviii/morse-releases/releases).
+The cask installs the DMG from [Morse's GitHub releases](https://github.com/minor-inventions/morse-releases/releases).
 Morse checks for in-app updates through Sparkle. The **Update Morse cask** workflow checks
 the latest stable release daily and pins its version and SHA-256. It can also be run from
 this tap's Actions tab to pick up a release sooner.
